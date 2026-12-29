@@ -1,3 +1,5 @@
+Last updated: 2026-12-02
+
 # مكتبة progressbar2 للغة APL
 
 أشرطة تقدم. كلمات عربية للغة APL تلف حزمة Python الحقيقية `progressbar`.
